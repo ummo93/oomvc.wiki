@@ -38,7 +38,8 @@ import { Request } from "oomvc/lib/Request";
 class MainCtrl extends Controller {
  
     public viewPath = "./src/views/"; // Redefining view path. Defaults = "./src/views/"
-     
+    public partialsPath = "./src/views/inc/"; // Redefine path to handlebars partials. Defaults = "./src/views/"
+
      @Controller.get("/hello/:name")
      private getUser(req: Request, res: Response) {
          res.send(`Hello ${req.params.get("name")}!`, 200);
