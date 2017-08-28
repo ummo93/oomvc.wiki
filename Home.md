@@ -64,7 +64,7 @@ class MainCtrl extends Controller {
     }
 }
  
-export default new MainCtrl();
+export default new MainCtrl().init();
 ```
 
 Controller which extends MainCtrl class has .render() method for rendering views.
